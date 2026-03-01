@@ -48,8 +48,8 @@
 
 ### 📫 Как со мной связаться
 
-* **Telegram:** [@твой_ник_в_тг]
-* **Email:** [твой_email@example.com]
+* **Telegram:** @teacherdzadv
+* **Email:** (mailto:zadvornyj_d@t.top-academy.ru)
 
 ---
 ⭐️ *Открыт к интересным проектам в сфере автоматизации, администрирования и образовательных IT-инициатив.*
